@@ -1,0 +1,7 @@
+[Universal Engineers ](https://www.universal-engineers.net/)is the leading manufacturer of Heavy Duty Universal Cross Joint / [U J Cross](https://www.universal-engineers.net/universal-cross-joint) as per ASTM or DIN standard as per the specifications / drawings supplied by clients of various industries .
+        These are made from Alloy steel , Hardened & Grind  to be optimum quality .
+        This Heavy Duty offered range is made utilizing high grade raw material and latest technology in complete adherence with the international quality norms and standards.
+All the products , manufactured by [Universal Engineers](https://www.universal-engineers.net/) undergoes highest standards of Inspection as as to meet standards/ specifications / drawings supplied by clients .
+      Instruments like Digital Verniers , Inside & Outside Micrometers, Bore-dial gauges , Slip gauges , Height gauges, Surface Plates etc are used for [Final Inspections](https://www.universal-engineers.net/manufacturing-facility) of all the products  manufactured by [Universal Engineers](https://www.universal-engineers.net/contact) are precision engineering spares .
+      As per [client](https://www.universal-engineers.net/esteemed-clients) requirements , we provide Third Party Inspection from Tata, Lloyds, etc as per QAP .
+for more info , visit - [https://www.universal-engineers.net](https://www.universal-engineers.net/universal-cross-joint)
