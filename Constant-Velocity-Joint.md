@@ -1,0 +1,6 @@
+[Universal Engineers](https://www.universal-engineers.net/) is a leading manufacturer  & suppliers of Constant Velocity Joint / C . V Joints, which are imported substitute & also supplied as per custom designs  ,[precision engineering spares](https://www.universal-engineers.net/constant-velocity-joint) .
+          Universal Engineers is the leading manufacturer of [Constant Velocity Joint](https://www.universal-engineers.net/constant-velocity-joint) / C . V Joints, as per ASTM or DIN standard as per the specifications / drawings supplied by clients of various industries .
+All the products , manufactured by [Universal Engineers](https://www.universal-engineers.net/) undergoes highest standards of Inspection as as to meet standards/ specifications / drawings supplied by clients . 
+Tools like designing software, scanners and design data s are used extensively by [Universal Engineers](https://www.universal-engineers.net/contact) , as per std.
+      All the designs and drawings are approved from the [clients](https://www.universal-engineers.net/esteemed-clients) , before the next stage of manufacturing process , to ensure optimum and  best fitment product , delivered as required by the clients .
+for more info Visit - https://www.universal-engineers.net/
