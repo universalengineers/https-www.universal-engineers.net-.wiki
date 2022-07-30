@@ -1,0 +1,7 @@
+[Universal Engineers](https://www.universal-engineers.net/) is the leading manufacturer of Ball Screw Assembly as per ASTM or DIN standard as per the specifications / drawings supplied by [clients](https://www.universal-engineers.net/esteemed-clients) of various industries .
+        The assembly consist of[ Ball Screw](https://www.universal-engineers.net/ball-screw-assembly), Central Preset Moving Nut, Support Housing on both sides, which are [precision engineering spares ](https://www.universal-engineers.net/ball-screw-assembly).
+        These are made from Alloy steel , Hardened & Grind  to be optimum quality .
+All the products , manufactured by [Universal Engineers](https://www.universal-engineers.net/) undergoes highest standards of Inspection as as to meet standards/ specifications / drawings supplied by clients .
+      Instruments like Digital Verniers , Inside & Outside Micrometers, Bore-dial gauges , Slip gauges , Height gauges, Surface Plates etc are used for [Final Inspections](https://www.universal-engineers.net/manufacturing-facility) of all the products  manufactured by [Universal Engineers](https://www.universal-engineers.net/contact) are precision engineering spares .
+      As per [client](https://www.universal-engineers.net/esteemed-clients) requirements , we provide Third Party Inspection from Tata, Lloyds, etc as per QAP .
+For more information , Visit - https://www.universal-engineers.net/
