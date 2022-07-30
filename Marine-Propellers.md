@@ -1,0 +1,7 @@
+[Universal Engineers](https://www.universal-engineers.net/contact) is the leading manufacturer of [Large Marine Propellers](https://www.universal-engineers.net/marine-propeller) as per ASTM or DIN standard as per the specifications / drawings supplied by clients of [various industries, precision engineering spares ](https://www.universal-engineers.net/esteemed-clients).
+        The [Big Propellers](https://www.universal-engineers.net/marine-propeller) consist of 3, 4, 5, 6 Vanes of required shapes as per applications .
+        These are made from Bronze, Al Bronze & Grind  to be optimum quality .
+All the products , manufactured by [Universal Engineers](https://www.universal-engineers.net/) undergoes highest standards of Inspection as as to meet standards/ specifications / drawings supplied by clients .
+Instruments like Digital Verniers , Inside & Outside Micrometers, Bore-dial gauges , Slip gauges , Height gauges, Surface Plates etc are used for [Final Inspections](https://www.universal-engineers.net/manufacturing-facility) of all the products  manufactured by [Universal Engineers](https://www.universal-engineers.net/contact) are precision engineering spares .
+As per [client](https://www.universal-engineers.net/esteemed-clients) requirements , we provide Third Party Inspection from Tata, Lloyds, etc as per QAP .
+for more info , visit - https://www.universal-engineers.net/
