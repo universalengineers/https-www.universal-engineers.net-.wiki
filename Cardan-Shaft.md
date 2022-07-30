@@ -1,0 +1,7 @@
+[Universal Engineers](https://www.universal-engineers.net/contact) is the leading manufacturer of [Heavy Duty Cardan Shaft](https://www.universal-engineers.net/cardan-shaft) as per ASTM or DIN standard as per the specifications / drawings supplied by clients of various industries,  [precision engineering spares](https://www.universal-engineers.net/cardan-shaft) .
+         This Heavy Duty offered range is made utilizing high grade raw material and latest technology in complete adherence with the international quality norms and standards. 
+        These are made from Alloy steel , Hardened & Grind  to be optimum quality .
+Every product manufactured by [Universal Engineers ](https://www.universal-engineers.net/)goes through detailed process of designing , modelling , drawing generation etc as per ASTM or DIN standard for all clients .
+      Tools like designing software, scanners and design data s are used extensively by [Universal Engineers](https://www.universal-engineers.net/contact) , as per std.
+      All the designs and drawings are approved from the [clients](https://www.universal-engineers.net/esteemed-clients) , before the next stage of manufacturing process , to ensure optimum and  best fitment product , delivered as required by the clients .
+for more info , visit -https://www.universal-engineers.net/
