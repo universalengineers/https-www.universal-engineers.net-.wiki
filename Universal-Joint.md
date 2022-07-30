@@ -1,0 +1,6 @@
+[Universal Engineers](https://www.universal-engineers.net/) is the leading manufacturer of [Double Universal Joint](https://www.universal-engineers.net/universal-joints) as per ASTM or DIN standard as per the specifications / drawings supplied by [clients](https://www.universal-engineers.net/esteemed-clients) of various industries ,precision engineering spares .
+        These [Joints](https://www.universal-engineers.net/universal-joints) can be machined to accommodate Bores, Keyways, Square & Hexagonal holes, as standard. Range covers outside diameters from 10 to 150 mm . 
+Every product manufactured by [Universal Engineers ](https://www.universal-engineers.net/)goes through detailed process of designing , modelling , drawing generation etc as per ASTM or DIN standard for all clients .
+      Tools like designing software, scanners and design data s are used extensively by [Universal Engineers](https://www.universal-engineers.net/contact) , as per std.
+        All the designs and drawings are approved from the [clients](https://www.universal-engineers.net/esteemed-clients) , before the next stage of manufacturing process , to ensure optimum and  best fitment product , delivered as required by the clients .
+for more info , visit - https://www.universal-engineers.net/
